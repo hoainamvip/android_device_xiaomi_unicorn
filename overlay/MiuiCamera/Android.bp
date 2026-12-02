@@ -1,4 +1,11 @@
 runtime_resource_overlay {
     name: "MiuiCameraResUnicorn",
     product_specific: true,
+    overrides: [
+        "Aperture",
+        "ApertureLensLauncher",
+        "ApertureFrameworksBaseOverlay",
+        "Camera2",
+        "Snap",
+    ],
 }

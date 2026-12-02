@@ -39,5 +39,4 @@ PRODUCT_SOONG_NAMESPACES += \
 $(call inherit-product-if-exists, device/xiaomi/miuicamera-unicorn/device.mk)
 
 # Remove stock camera
-PRODUCT_PACKAGES += RemoveStockCamera
 PRODUCT_PACKAGES += MiuiCameraResUnicorn
