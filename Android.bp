@@ -1,8 +1,11 @@
-//
-// Copyright (C) 2022-2024 The LineageOS Project
-//
-// SPDX-License-Identifier: Apache-2.0
-//
-
-soong_namespace {
+phony {
+    name: "RemoveStockCamera",
+    product_specific: true,
+    overrides: [
+        "Aperture",
+        "ApertureLensLauncher",
+        "ApertureFrameworksBaseOverlay",
+        "Camera2",
+        "Snap",
+    ],
 }

@@ -34,3 +34,10 @@ PRODUCT_PACKAGES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
+
+# MiuiCamera
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-unicorn/device.mk)
+
+# Remove stock camera
+PRODUCT_PACKAGES += RemoveStockCamera
+PRODUCT_PACKAGES += MiuiCameraResUnicorn
