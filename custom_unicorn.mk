@@ -26,4 +26,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
 # Signing keys
--include vendor/custom-priv/keys/keys.mk
+-include vendor/lineage-priv/keys/keys.mk
